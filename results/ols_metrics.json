@@ -1,0 +1,9 @@
+{
+  "observations": 123,
+  "r_squared": 0.8577468250773974,
+  "adjusted_r_squared": 0.8541606105835503,
+  "durbin_watson": 0.5535104895004537,
+  "gdp_elasticity": 3.694173874444714,
+  "yield_elasticity": -2.7550664167659025,
+  "holiday_effect_percent": 17.563946477157042
+}

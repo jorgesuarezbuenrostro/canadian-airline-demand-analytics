@@ -1,0 +1,914 @@
+REF_DATE,GEO,DGUID,Operational and financial statistics,UOM,UOM_ID,SCALAR_FACTOR,SCALAR_ID,VECTOR,COORDINATE,VALUE,STATUS,SYMBOL,TERMINATED,DECIMALS
+2015-01,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5507.0,,,,0
+2015-01,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,13774656.0,,,,0
+2015-01,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,16896129.0,,,,0
+2015-01,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,81.5,,,,1
+2015-01,Canada,2021A000011124,Kilograms of goods,Kilograms,192,thousands,3,v11745,1.3,,..,,t,0
+2015-01,Canada,2021A000011124,Goods tonne-kilometres,Tonne-kilometres,285,thousands,3,v11746,1.4,,..,,t,0
+2015-01,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,169.0,,,,0
+2015-01,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,540328.0,,,,0
+2015-01,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1542061.0,,,,0
+2015-01,Canada,2021A000011124,Total operating expenses,Dollars,81,thousands,3,v11750,1.8,,..,,t,0
+2015-01,Canada,2021A000011124,Total interest expenses,Dollars,81,thousands,3,v11751,1.9,,..,,t,0
+2015-02,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5333.0,,,,0
+2015-02,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,12918782.0,,,,0
+2015-02,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,15483183.0,,,,0
+2015-02,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,83.4,,,,1
+2015-02,Canada,2021A000011124,Kilograms of goods,Kilograms,192,thousands,3,v11745,1.3,,..,,t,0
+2015-02,Canada,2021A000011124,Goods tonne-kilometres,Tonne-kilometres,285,thousands,3,v11746,1.4,,..,,t,0
+2015-02,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,155.0,,,,0
+2015-02,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,496476.0,,,,0
+2015-02,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1472896.0,,,,0
+2015-02,Canada,2021A000011124,Total operating expenses,Dollars,81,thousands,3,v11750,1.8,,..,,t,0
+2015-02,Canada,2021A000011124,Total interest expenses,Dollars,81,thousands,3,v11751,1.9,,..,,t,0
+2015-03,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6073.0,,,,0
+2015-03,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,14960327.0,,,,0
+2015-03,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,17900009.0,,,,0
+2015-03,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,83.6,,,,1
+2015-03,Canada,2021A000011124,Kilograms of goods,Kilograms,192,thousands,3,v11745,1.3,,..,,t,0
+2015-03,Canada,2021A000011124,Goods tonne-kilometres,Tonne-kilometres,285,thousands,3,v11746,1.4,,..,,t,0
+2015-03,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,174.0,,,,0
+2015-03,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,568647.0,,,,0
+2015-03,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1701527.0,,,,0
+2015-03,Canada,2021A000011124,Total operating expenses,Dollars,81,thousands,3,v11750,1.8,,..,,t,0
+2015-03,Canada,2021A000011124,Total interest expenses,Dollars,81,thousands,3,v11751,1.9,,..,,t,0
+2015-04,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5601.0,,,,0
+2015-04,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,13548366.0,,,,0
+2015-04,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,16298759.0,,,,0
+2015-04,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,83.1,,,,1
+2015-04,Canada,2021A000011124,Kilograms of goods,Kilograms,192,thousands,3,v11745,1.3,,..,,t,0
+2015-04,Canada,2021A000011124,Goods tonne-kilometres,Tonne-kilometres,285,thousands,3,v11746,1.4,,..,,t,0
+2015-04,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,159.0,,,,0
+2015-04,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,519263.0,,,,0
+2015-04,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1511966.0,,,,0
+2015-04,Canada,2021A000011124,Total operating expenses,Dollars,81,thousands,3,v11750,1.8,,..,,t,0
+2015-04,Canada,2021A000011124,Total interest expenses,Dollars,81,thousands,3,v11751,1.9,,..,,t,0
+2015-05,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5421.0,,,,0
+2015-05,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,13642565.0,,,,0
+2015-05,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,16612457.0,,,,0
+2015-05,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.1,,,,1
+2015-05,Canada,2021A000011124,Kilograms of goods,Kilograms,192,thousands,3,v11745,1.3,,..,,t,0
+2015-05,Canada,2021A000011124,Goods tonne-kilometres,Tonne-kilometres,285,thousands,3,v11746,1.4,,..,,t,0
+2015-05,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,160.0,,,,0
+2015-05,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,529827.0,,,,0
+2015-05,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1532594.0,,,,0
+2015-05,Canada,2021A000011124,Total operating expenses,Dollars,81,thousands,3,v11750,1.8,,..,,t,0
+2015-05,Canada,2021A000011124,Total interest expenses,Dollars,81,thousands,3,v11751,1.9,,..,,t,0
+2015-06,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5608.0,,,,0
+2015-06,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,14673805.0,,,,0
+2015-06,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,17537011.0,,,,0
+2015-06,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,83.7,,,,1
+2015-06,Canada,2021A000011124,Kilograms of goods,Kilograms,192,thousands,3,v11745,1.3,,..,,t,0
+2015-06,Canada,2021A000011124,Goods tonne-kilometres,Tonne-kilometres,285,thousands,3,v11746,1.4,,..,,t,0
+2015-06,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,166.0,,,,0
+2015-06,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,556826.0,,,,0
+2015-06,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1652320.0,,,,0
+2015-06,Canada,2021A000011124,Total operating expenses,Dollars,81,thousands,3,v11750,1.8,,..,,t,0
+2015-06,Canada,2021A000011124,Total interest expenses,Dollars,81,thousands,3,v11751,1.9,,..,,t,0
+2015-07,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6441.0,,,,0
+2015-07,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,17258608.0,,,,0
+2015-07,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,19964152.0,,,,0
+2015-07,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,86.4,,,,1
+2015-07,Canada,2021A000011124,Kilograms of goods,Kilograms,192,thousands,3,v11745,1.3,,..,,t,0
+2015-07,Canada,2021A000011124,Goods tonne-kilometres,Tonne-kilometres,285,thousands,3,v11746,1.4,,..,,t,0
+2015-07,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,185.0,,,,0
+2015-07,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,631472.0,,,,0
+2015-07,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1907357.0,,,,0
+2015-07,Canada,2021A000011124,Total operating expenses,Dollars,81,thousands,3,v11750,1.8,,..,,t,0
+2015-07,Canada,2021A000011124,Total interest expenses,Dollars,81,thousands,3,v11751,1.9,,..,,t,0
+2015-08,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6712.0,,,,0
+2015-08,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,17954423.0,,,,0
+2015-08,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,20199141.0,,,,0
+2015-08,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,88.9,,,,1
+2015-08,Canada,2021A000011124,Kilograms of goods,Kilograms,192,thousands,3,v11745,1.3,,..,,t,0
+2015-08,Canada,2021A000011124,Goods tonne-kilometres,Tonne-kilometres,285,thousands,3,v11746,1.4,,..,,t,0
+2015-08,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,187.0,,,,0
+2015-08,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,641417.0,,,,0
+2015-08,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2042863.0,,,,0
+2015-08,Canada,2021A000011124,Total operating expenses,Dollars,81,thousands,3,v11750,1.8,,..,,t,0
+2015-08,Canada,2021A000011124,Total interest expenses,Dollars,81,thousands,3,v11751,1.9,,..,,t,0
+2015-09,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5532.0,,,,0
+2015-09,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,14584361.0,,,,0
+2015-09,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,17573252.0,,,,0
+2015-09,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,83.0,,,,1
+2015-09,Canada,2021A000011124,Kilograms of goods,Kilograms,192,thousands,3,v11745,1.3,,..,,t,0
+2015-09,Canada,2021A000011124,Goods tonne-kilometres,Tonne-kilometres,285,thousands,3,v11746,1.4,,..,,t,0
+2015-09,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,165.0,,,,0
+2015-09,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,561227.0,,,,0
+2015-09,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1612529.0,,,,0
+2015-09,Canada,2021A000011124,Total operating expenses,Dollars,81,thousands,3,v11750,1.8,,..,,t,0
+2015-09,Canada,2021A000011124,Total interest expenses,Dollars,81,thousands,3,v11751,1.9,,..,,t,0
+2015-10,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5316.0,,,,0
+2015-10,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,13001158.0,,,,0
+2015-10,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,15893249.0,,,,0
+2015-10,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,81.8,,,,1
+2015-10,Canada,2021A000011124,Kilograms of goods,Kilograms,192,thousands,3,v11745,1.3,,..,,t,0
+2015-10,Canada,2021A000011124,Goods tonne-kilometres,Tonne-kilometres,285,thousands,3,v11746,1.4,,..,,t,0
+2015-10,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,156.0,,,,0
+2015-10,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,510810.0,,,,0
+2015-10,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1458471.0,,,,0
+2015-10,Canada,2021A000011124,Total operating expenses,Dollars,81,thousands,3,v11750,1.8,,..,,t,0
+2015-10,Canada,2021A000011124,Total interest expenses,Dollars,81,thousands,3,v11751,1.9,,..,,t,0
+2015-11,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,4862.0,,,,0
+2015-11,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,11199829.0,,,,0
+2015-11,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,14138881.0,,,,0
+2015-11,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,79.2,,,,1
+2015-11,Canada,2021A000011124,Kilograms of goods,Kilograms,192,thousands,3,v11745,1.3,,..,,t,0
+2015-11,Canada,2021A000011124,Goods tonne-kilometres,Tonne-kilometres,285,thousands,3,v11746,1.4,,..,,t,0
+2015-11,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,142.0,,,,0
+2015-11,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,454165.0,,,,0
+2015-11,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1297292.0,,,,0
+2015-11,Canada,2021A000011124,Total operating expenses,Dollars,81,thousands,3,v11750,1.8,,..,,t,0
+2015-11,Canada,2021A000011124,Total interest expenses,Dollars,81,thousands,3,v11751,1.9,,..,,t,0
+2015-12,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5716.0,,,,0
+2015-12,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,13759426.0,,,,0
+2015-12,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,16965351.0,,,,0
+2015-12,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,81.1,,,,1
+2015-12,Canada,2021A000011124,Kilograms of goods,Kilograms,192,thousands,3,v11745,1.3,,..,,t,0
+2015-12,Canada,2021A000011124,Goods tonne-kilometres,Tonne-kilometres,285,thousands,3,v11746,1.4,,..,,t,0
+2015-12,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,167.0,,,,0
+2015-12,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,534607.0,,,,0
+2015-12,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1634871.0,,,,0
+2015-12,Canada,2021A000011124,Total operating expenses,Dollars,81,thousands,3,v11750,1.8,,..,,t,0
+2015-12,Canada,2021A000011124,Total interest expenses,Dollars,81,thousands,3,v11751,1.9,,..,,t,0
+2016-01,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5763.0,,,,0
+2016-01,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,14628335.0,,,,0
+2016-01,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,18060983.0,,,,0
+2016-01,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,81.0,,,,1
+2016-01,Canada,2021A000011124,Kilograms of goods,Kilograms,192,thousands,3,v11745,1.3,,..,,t,0
+2016-01,Canada,2021A000011124,Goods tonne-kilometres,Tonne-kilometres,285,thousands,3,v11746,1.4,,..,,t,0
+2016-01,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,174.0,,,,0
+2016-01,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,559588.0,,,,0
+2016-01,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1525009.0,,,,0
+2016-01,Canada,2021A000011124,Total operating expenses,Dollars,81,thousands,3,v11750,1.8,,..,,t,0
+2016-01,Canada,2021A000011124,Total interest expenses,Dollars,81,thousands,3,v11751,1.9,,..,,t,0
+2016-02,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5706.0,,,,0
+2016-02,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,14016238.0,,,,0
+2016-02,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,17032608.0,,,,0
+2016-02,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.3,,,,1
+2016-02,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,163.0,,,,0
+2016-02,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,527009.0,,,,0
+2016-02,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1478455.0,,,,0
+2016-03,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6330.0,,,,0
+2016-03,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,15534296.0,,,,0
+2016-03,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,18777378.0,,,,0
+2016-03,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.7,,,,1
+2016-03,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,177.0,,,,0
+2016-03,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,576724.0,,,,0
+2016-03,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1680636.0,,,,0
+2016-04,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5758.0,,,,0
+2016-04,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,14029684.0,,,,0
+2016-04,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,16935992.0,,,,0
+2016-04,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.8,,,,1
+2016-04,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,160.0,,,,0
+2016-04,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,518529.0,,,,0
+2016-04,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1417562.0,,,,0
+2016-05,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5785.0,,,,0
+2016-05,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,14523105.0,,,,0
+2016-05,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,17593860.0,,,,0
+2016-05,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.5,,,,1
+2016-05,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,159.0,,,,0
+2016-05,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,538662.0,,,,0
+2016-05,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1500596.0,,,,0
+2016-06,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6095.0,,,,0
+2016-06,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,16366568.0,,,,0
+2016-06,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,19970987.0,,,,0
+2016-06,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.0,,,,1
+2016-06,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,169.0,,,,0
+2016-06,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,610535.0,,,,0
+2016-06,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1709132.0,,,,0
+2016-07,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7155.0,,,,0
+2016-07,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,19875192.0,,,,0
+2016-07,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,23160067.0,,,,0
+2016-07,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,85.8,,,,1
+2016-07,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,190.0,,,,0
+2016-07,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,700857.0,,,,0
+2016-07,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2082676.0,,,,0
+2016-08,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7425.0,,,,0
+2016-08,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,20553355.0,,,,0
+2016-08,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,23262759.0,,,,0
+2016-08,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,88.4,,,,1
+2016-08,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,194.0,,,,0
+2016-08,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,710617.0,,,,0
+2016-08,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2154154.0,,,,0
+2016-09,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6179.0,,,,0
+2016-09,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,16734269.0,,,,0
+2016-09,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,20337618.0,,,,0
+2016-09,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.3,,,,1
+2016-09,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,174.0,,,,0
+2016-09,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,620166.0,,,,0
+2016-09,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1693675.0,,,,0
+2016-10,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5841.0,,,,0
+2016-10,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,14606978.0,,,,0
+2016-10,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,18160992.0,,,,0
+2016-10,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,80.4,,,,1
+2016-10,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,163.0,,,,0
+2016-10,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,564360.0,,,,0
+2016-10,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1524703.0,,,,0
+2016-11,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5301.0,,,,0
+2016-11,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,12379595.0,,,,0
+2016-11,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,15753260.0,,,,0
+2016-11,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,78.6,,,,1
+2016-11,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,147.0,,,,0
+2016-11,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,487725.0,,,,0
+2016-11,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1347514.0,,,,0
+2016-12,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6174.0,,,,0
+2016-12,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,15326312.0,,,,0
+2016-12,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,18782454.0,,,,0
+2016-12,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,81.6,,,,1
+2016-12,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,173.0,,,,0
+2016-12,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,579869.0,,,,0
+2016-12,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1697358.0,,,,0
+2017-01,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6243.0,,,,0
+2017-01,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,16102206.0,,,,0
+2017-01,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,19797256.0,,,,0
+2017-01,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,81.3,,,,1
+2017-01,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,179.0,,,,0
+2017-01,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,601542.0,,,,0
+2017-01,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1648716.0,,,,0
+2017-02,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5987.0,,,,0
+2017-02,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,14922698.0,,,,0
+2017-02,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,18210055.0,,,,0
+2017-02,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,81.9,,,,1
+2017-02,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,164.0,,,,0
+2017-02,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,552422.0,,,,0
+2017-02,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1499741.0,,,,0
+2017-03,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6965.0,,,,0
+2017-03,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,17394336.0,,,,0
+2017-03,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,21100061.0,,,,0
+2017-03,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.4,,,,1
+2017-03,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,189.0,,,,0
+2017-03,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,638913.0,,,,0
+2017-03,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1801992.0,,,,0
+2017-04,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6597.0,,,,0
+2017-04,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,16481935.0,,,,0
+2017-04,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,19530375.0,,,,0
+2017-04,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,84.4,,,,1
+2017-04,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,174.0,,,,0
+2017-04,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,593871.0,,,,0
+2017-04,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1685839.0,,,,0
+2017-05,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6236.0,,,,0
+2017-05,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,15857807.0,,,,0
+2017-05,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,19335751.0,,,,0
+2017-05,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.0,,,,1
+2017-05,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,172.0,,,,0
+2017-05,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,587931.0,,,,0
+2017-05,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1650751.0,,,,0
+2017-06,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6656.0,,,,0
+2017-06,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,17991920.0,,,,0
+2017-06,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,21799445.0,,,,0
+2017-06,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.5,,,,1
+2017-06,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,183.0,,,,0
+2017-06,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,663114.0,,,,0
+2017-06,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1882398.0,,,,0
+2017-07,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7619.0,,,,0
+2017-07,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,21364590.0,,,,0
+2017-07,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,24999146.0,,,,0
+2017-07,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,85.5,,,,1
+2017-07,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,204.0,,,,0
+2017-07,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,754344.0,,,,0
+2017-07,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2245976.0,,,,0
+2017-08,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,8035.0,,,,0
+2017-08,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,22332807.0,,,,0
+2017-08,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,24942349.0,,,,0
+2017-08,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,89.5,,,,1
+2017-08,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,202.0,,,,0
+2017-08,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,759311.0,,,,0
+2017-08,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2389525.0,,,,0
+2017-09,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6534.0,,,,0
+2017-09,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,18094695.0,,,,0
+2017-09,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,22052932.0,,,,0
+2017-09,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.1,,,,1
+2017-09,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,179.0,,,,0
+2017-09,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,668543.0,,,,0
+2017-09,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1862319.0,,,,0
+2017-10,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6280.0,,,,0
+2017-10,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,15857670.0,,,,0
+2017-10,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,19742166.0,,,,0
+2017-10,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,80.3,,,,1
+2017-10,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,171.0,,,,0
+2017-10,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,613650.0,,,,0
+2017-10,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1662325.0,,,,0
+2017-11,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5782.0,,,,0
+2017-11,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,13828217.0,,,,0
+2017-11,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,17295092.0,,,,0
+2017-11,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,80.0,,,,1
+2017-11,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,159.0,,,,0
+2017-11,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,529094.0,,,,0
+2017-11,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1512809.0,,,,0
+2017-12,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6611.0,,,,0
+2017-12,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,16795998.0,,,,0
+2017-12,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,20484828.0,,,,0
+2017-12,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.0,,,,1
+2017-12,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,184.0,,,,0
+2017-12,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,624986.0,,,,0
+2017-12,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1891743.0,,,,0
+2018-01,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6594.0,,,,0
+2018-01,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,17381148.0,,,,0
+2018-01,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,21218480.0,,,,0
+2018-01,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,81.9,,,,1
+2018-01,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,189.0,,,,0
+2018-01,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,640229.0,,,,0
+2018-01,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1780087.0,,,,0
+2018-02,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6332.0,,,,0
+2018-02,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,16153249.0,,,,0
+2018-02,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,19402054.0,,,,0
+2018-02,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,83.3,,,,1
+2018-02,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,174.0,,,,0
+2018-02,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,584729.0,,,,0
+2018-02,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1633542.0,,,,0
+2018-03,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7430.0,,,,0
+2018-03,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,19128668.0,,,,0
+2018-03,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,22624775.0,,,,0
+2018-03,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,84.5,,,,1
+2018-03,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,197.0,,,,0
+2018-03,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,671735.0,,,,0
+2018-03,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2041602.0,,,,0
+2018-04,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6744.0,,,,0
+2018-04,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,17147488.0,,,,0
+2018-04,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,20456841.0,,,,0
+2018-04,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,83.8,,,,1
+2018-04,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,177.0,,,,0
+2018-04,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,610082.0,,,,0
+2018-04,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1770807.0,,,,0
+2018-05,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6631.0,,,,0
+2018-05,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,17120279.0,,,,0
+2018-05,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,20819781.0,,,,0
+2018-05,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.2,,,,1
+2018-05,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,178.0,,,,0
+2018-05,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,622453.0,,,,0
+2018-05,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1789294.0,,,,0
+2018-06,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7133.0,,,,0
+2018-06,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,19968188.0,,,,0
+2018-06,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,23743450.0,,,,0
+2018-06,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,84.1,,,,1
+2018-06,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,194.0,,,,0
+2018-06,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,700959.0,,,,0
+2018-06,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2073373.0,,,,0
+2018-07,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,8133.0,,,,0
+2018-07,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,23167914.0,,,,0
+2018-07,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,26811086.0,,,,0
+2018-07,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,86.4,,,,1
+2018-07,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,216.0,,,,0
+2018-07,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,790655.0,,,,0
+2018-07,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2421287.0,,,,0
+2018-08,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,8463.0,,,,0
+2018-08,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,24047825.0,,,,0
+2018-08,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,26901222.0,,,,0
+2018-08,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,89.4,,,,1
+2018-08,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,217.0,,,,0
+2018-08,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,793608.0,,,,0
+2018-08,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2621620.0,,,,0
+2018-09,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6946.0,,,,0
+2018-09,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,19748951.0,,,,0
+2018-09,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,24001401.0,,,,0
+2018-09,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.3,,,,1
+2018-09,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,193.0,,,,0
+2018-09,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,704807.0,,,,0
+2018-09,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2056436.0,,,,0
+2018-10,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6615.0,,,,0
+2018-10,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,17206554.0,,,,0
+2018-10,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,21184451.0,,,,0
+2018-10,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,81.2,,,,1
+2018-10,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,180.0,,,,0
+2018-10,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,630110.0,,,,0
+2018-10,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1871885.0,,,,0
+2018-11,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6090.0,,,,0
+2018-11,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,14893933.0,,,,0
+2018-11,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,18433826.0,,,,0
+2018-11,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,80.8,,,,1
+2018-11,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,166.0,,,,0
+2018-11,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,550428.0,,,,0
+2018-11,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1665288.0,,,,0
+2018-12,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6928.0,,,,0
+2018-12,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,17661156.0,,,,0
+2018-12,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,21476120.0,,,,0
+2018-12,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.2,,,,1
+2018-12,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,189.0,,,,0
+2018-12,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,632361.0,,,,0
+2018-12,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2082720.0,,,,0
+2019-01,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6882.0,,,,0
+2019-01,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,18289921.0,,,,0
+2019-01,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,22425821.0,,,,0
+2019-01,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,81.6,,,,1
+2019-01,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,200.0,,,,0
+2019-01,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,664655.0,,,,0
+2019-01,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1974815.0,,,,0
+2019-02,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6667.0,,,,0
+2019-02,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,17199691.0,,,,0
+2019-02,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,20466425.0,,,,0
+2019-02,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,84.0,,,,1
+2019-02,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,182.0,,,,0
+2019-02,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,606944.0,,,,0
+2019-02,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1781425.0,,,,0
+2019-03,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7688.0,,,,0
+2019-03,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,19851949.0,,,,0
+2019-03,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,23446301.0,,,,0
+2019-03,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,84.7,,,,1
+2019-03,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,203.0,,,,0
+2019-03,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,693903.0,,,,0
+2019-03,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2166147.0,,,,0
+2019-04,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7054.0,,,,0
+2019-04,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,18017347.0,,,,0
+2019-04,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,21258955.0,,,,0
+2019-04,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,84.8,,,,1
+2019-04,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,182.0,,,,0
+2019-04,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,641220.0,,,,0
+2019-04,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1918532.0,,,,0
+2019-05,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6822.0,,,,0
+2019-05,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,17891206.0,,,,0
+2019-05,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,21315249.0,,,,0
+2019-05,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,83.9,,,,1
+2019-05,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,178.0,,,,0
+2019-05,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,640802.0,,,,0
+2019-05,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2005653.0,,,,0
+2019-06,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7204.0,,,,0
+2019-06,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,20291513.0,,,,0
+2019-06,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,23507284.0,,,,0
+2019-06,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,86.3,,,,1
+2019-06,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,188.0,,,,0
+2019-06,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,702740.0,,,,0
+2019-06,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2268100.0,,,,0
+2019-07,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,8028.0,,,,0
+2019-07,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,22782656.0,,,,0
+2019-07,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,26259187.0,,,,0
+2019-07,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,86.8,,,,1
+2019-07,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,209.0,,,,0
+2019-07,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,782779.0,,,,0
+2019-07,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2502527.0,,,,0
+2019-08,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,8276.0,,,,0
+2019-08,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,23479333.0,,,,0
+2019-08,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,26443198.0,,,,0
+2019-08,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,88.8,,,,1
+2019-08,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,210.0,,,,0
+2019-08,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,791040.0,,,,0
+2019-08,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2714663.0,,,,0
+2019-09,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6913.0,,,,0
+2019-09,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,19494651.0,,,,0
+2019-09,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,23323756.0,,,,0
+2019-09,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,83.6,,,,1
+2019-09,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,186.0,,,,0
+2019-09,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,690339.0,,,,0
+2019-09,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2140681.0,,,,0
+2019-10,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6608.0,,,,0
+2019-10,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,17289014.0,,,,0
+2019-10,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,21336939.0,,,,0
+2019-10,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,81.0,,,,1
+2019-10,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,178.0,,,,0
+2019-10,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,639337.0,,,,0
+2019-10,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1904614.0,,,,0
+2019-11,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6145.0,,,,0
+2019-11,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,15325031.0,,,,0
+2019-11,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,18969082.0,,,,0
+2019-11,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,80.8,,,,1
+2019-11,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,169.0,,,,0
+2019-11,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,577991.0,,,,0
+2019-11,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1740292.0,,,,0
+2019-12,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7172.0,,,,0
+2019-12,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,18407078.0,,,,0
+2019-12,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,22016414.0,,,,0
+2019-12,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,83.6,,,,1
+2019-12,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,192.0,,,,0
+2019-12,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,670399.0,,,,0
+2019-12,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2188170.0,,,,0
+2020-01,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7092.0,,,,0
+2020-01,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,18629755.0,,,,0
+2020-01,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,22706652.0,,,,0
+2020-01,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.0,,,,1
+2020-01,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,199.0,,,,0
+2020-01,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,695002.0,,,,0
+2020-01,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2082512.0,,,,0
+2020-02,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6946.0,,,,0
+2020-02,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,17108913.0,,,,0
+2020-02,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,20678728.0,,,,0
+2020-02,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.7,,,,1
+2020-02,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,183.0,,,,0
+2020-02,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,631811.0,,,,0
+2020-02,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1848036.0,,,,0
+2020-03,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,4322.0,,,,0
+2020-03,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,10927569.0,,,,0
+2020-03,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,16904614.0,,,,0
+2020-03,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,64.6,,,,1
+2020-03,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,147.0,,,,0
+2020-03,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,507419.0,,,,0
+2020-03,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1311953.0,,,,0
+2020-04,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,213.0,,,,0
+2020-04,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,436596.0,,,,0
+2020-04,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,1676064.0,,,,0
+2020-04,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,26.0,,,,1
+2020-04,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,17.0,,,,0
+2020-04,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,72362.0,,,,0
+2020-04,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,180885.0,,,,0
+2020-05,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,227.0,,,,0
+2020-05,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,457303.0,,,,0
+2020-05,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,1342008.0,,,,0
+2020-05,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,34.1,,,,1
+2020-05,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,13.0,,,,0
+2020-05,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,97404.0,,,,0
+2020-05,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,252847.0,,,,0
+2020-06,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,449.0,,,,0
+2020-06,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,888288.0,,,,0
+2020-06,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,1934285.0,,,,0
+2020-06,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,45.9,,,,1
+2020-06,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,22.0,,,,0
+2020-06,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,103392.0,,,,0
+2020-06,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,244133.0,,,,0
+2020-07,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,860.0,,,,0
+2020-07,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,1664868.0,,,,0
+2020-07,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,4009307.0,,,,0
+2020-07,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,41.5,,,,1
+2020-07,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,36.0,,,,0
+2020-07,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,132715.0,,,,0
+2020-07,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,293917.0,,,,0
+2020-08,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,1106.0,,,,0
+2020-08,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,2283315.0,,,,0
+2020-08,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,4676531.0,,,,0
+2020-08,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,48.8,,,,1
+2020-08,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,40.0,,,,0
+2020-08,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,148766.0,,,,0
+2020-08,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,354239.0,,,,0
+2020-09,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,931.0,,,,0
+2020-09,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,1961233.0,,,,0
+2020-09,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,4462336.0,,,,0
+2020-09,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,44.0,,,,1
+2020-09,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,38.0,,,,0
+2020-09,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,141477.0,,,,0
+2020-09,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,342892.0,,,,0
+2020-10,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,886.0,,,,0
+2020-10,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,1772983.0,,,,0
+2020-10,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,4424909.0,,,,0
+2020-10,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,40.1,,,,1
+2020-10,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,38.0,,,,0
+2020-10,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,149733.0,,,,0
+2020-10,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,337656.0,,,,0
+2020-11,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,781.0,,,,0
+2020-11,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,1592077.0,,,,0
+2020-11,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,3972768.0,,,,0
+2020-11,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,40.1,,,,1
+2020-11,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,35.0,,,,0
+2020-11,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,144366.0,,,,0
+2020-11,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,325598.0,,,,0
+2020-12,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,934.0,,,,0
+2020-12,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,2144053.0,,,,0
+2020-12,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,4528069.0,,,,0
+2020-12,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,47.4,,,,1
+2020-12,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,41.0,,,,0
+2020-12,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,162785.0,,,,0
+2020-12,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,431946.0,,,,0
+2021-01,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,797.0,,,,0
+2021-01,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,1860492.0,,,,0
+2021-01,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,4217317.0,,,,0
+2021-01,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,44.1,,,,1
+2021-01,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,36.0,,,,0
+2021-01,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,143657.0,,,,0
+2021-01,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,327526.0,,,,0
+2021-02,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,483.0,,,,0
+2021-02,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,1025429.0,,,,0
+2021-02,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,2495148.0,,,,0
+2021-02,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,41.1,,,,1
+2021-02,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,21.0,,,,0
+2021-02,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,110484.0,,,,0
+2021-02,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,267863.0,,,,0
+2021-03,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,522.0,,,,0
+2021-03,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,973135.0,,,,0
+2021-03,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,2142580.0,,,,0
+2021-03,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,45.4,,,,1
+2021-03,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,20.0,,,,0
+2021-03,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,120282.0,,,,0
+2021-03,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,299978.0,,,,0
+2021-04,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,520.0,,,,0
+2021-04,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,985254.0,,,,0
+2021-04,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,2216751.0,,,,0
+2021-04,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,44.4,,,,1
+2021-04,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,21.0,,,,0
+2021-04,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,126578.0,,,,0
+2021-04,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,295023.0,,,,0
+2021-05,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,514.0,,,,0
+2021-05,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,921982.0,,,,0
+2021-05,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,2417208.0,,,,0
+2021-05,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,38.1,,,,1
+2021-05,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,22.0,,,,0
+2021-05,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,122490.0,,,,0
+2021-05,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,295846.0,,,,0
+2021-06,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,844.0,,,,0
+2021-06,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,1679912.0,,,,0
+2021-06,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,3578256.0,,,,0
+2021-06,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,46.9,,,,1
+2021-06,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,32.0,,,,0
+2021-06,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,148712.0,,,,0
+2021-06,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,367009.0,,,,0
+2021-07,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,2010.0,,,,0
+2021-07,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,4225353.0,,,,0
+2021-07,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,6113706.0,,,,0
+2021-07,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,69.1,,,,1
+2021-07,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,54.0,,,,0
+2021-07,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,218066.0,,,,0
+2021-07,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,487094.0,,,,0
+2021-08,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,3255.0,,,,0
+2021-08,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,7203890.0,,,,0
+2021-08,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,9224395.0,,,,0
+2021-08,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,78.1,,,,1
+2021-08,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,81.0,,,,0
+2021-08,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,302954.0,,,,0
+2021-08,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,821179.0,,,,0
+2021-09,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,2939.0,,,,0
+2021-09,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,6608278.0,,,,0
+2021-09,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,9753034.0,,,,0
+2021-09,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,67.8,,,,1
+2021-09,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,89.0,,,,0
+2021-09,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,316651.0,,,,0
+2021-09,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,763748.0,,,,0
+2021-10,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,3128.0,,,,0
+2021-10,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,6999054.0,,,,0
+2021-10,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,10391059.0,,,,0
+2021-10,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,67.4,,,,1
+2021-10,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,96.0,,,,0
+2021-10,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,339224.0,,,,0
+2021-10,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,918247.0,,,,0
+2021-11,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,3162.0,,,,0
+2021-11,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,7197975.0,,,,0
+2021-11,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,10502181.0,,,,0
+2021-11,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,68.5,,,,1
+2021-11,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,98.0,,,,0
+2021-11,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,346235.0,,,,0
+2021-11,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1015370.0,,,,0
+2021-12,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,3931.0,,,,0
+2021-12,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,9310941.0,,,,0
+2021-12,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,13613208.0,,,,0
+2021-12,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,68.4,,,,1
+2021-12,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,125.0,,,,0
+2021-12,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,418972.0,,,,0
+2021-12,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1442109.0,,,,0
+2022-01,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,2606.0,,,,0
+2022-01,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,6642782.0,,,,0
+2022-01,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,11956167.0,,,,0
+2022-01,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,55.6,,,,1
+2022-01,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,105.0,,,,0
+2022-01,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,330627.0,,,,0
+2022-01,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,980386.0,,,,0
+2022-02,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,2730.0,,,,0
+2022-02,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,6705918.0,,,,0
+2022-02,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,10237380.0,,,,0
+2022-02,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,65.5,,,,1
+2022-02,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,90.0,,,,0
+2022-02,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,289134.0,,,,0
+2022-02,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,912502.0,,,,0
+2022-03,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,4244.0,,,,0
+2022-03,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,10447766.0,,,,0
+2022-03,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,13645011.0,,,,0
+2022-03,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,76.6,,,,1
+2022-03,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,117.0,,,,0
+2022-03,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,379742.0,,,,0
+2022-03,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1414321.0,,,,0
+2022-04,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,4669.0,,,,0
+2022-04,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,11480580.0,,,,0
+2022-04,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,14507877.0,,,,0
+2022-04,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,79.1,,,,1
+2022-04,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,124.0,,,,0
+2022-04,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,409436.0,,,,0
+2022-04,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1453870.0,,,,0
+2022-05,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5276.0,,,,0
+2022-05,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,13186150.0,,,,0
+2022-05,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,16702456.0,,,,0
+2022-05,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,78.9,,,,1
+2022-05,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,142.0,,,,0
+2022-05,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,474921.0,,,,0
+2022-05,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1582239.0,,,,0
+2022-06,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6001.0,,,,0
+2022-06,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,15951929.0,,,,0
+2022-06,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,19089138.0,,,,0
+2022-06,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,83.6,,,,1
+2022-06,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,156.0,,,,0
+2022-06,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,535354.0,,,,0
+2022-06,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1956772.0,,,,0
+2022-07,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6731.0,,,,0
+2022-07,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,18718935.0,,,,0
+2022-07,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,21529571.0,,,,0
+2022-07,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,86.9,,,,1
+2022-07,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,171.0,,,,0
+2022-07,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,602570.0,,,,0
+2022-07,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2379329.0,,,,0
+2022-08,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6849.0,,,,0
+2022-08,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,18921396.0,,,,0
+2022-08,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,21882098.0,,,,0
+2022-08,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,86.5,,,,1
+2022-08,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,176.0,,,,0
+2022-08,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,613734.0,,,,0
+2022-08,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2429620.0,,,,0
+2022-09,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5984.0,,,,0
+2022-09,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,16502344.0,,,,0
+2022-09,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,19778249.0,,,,0
+2022-09,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,83.4,,,,1
+2022-09,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,157.0,,,,0
+2022-09,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,554380.0,,,,0
+2022-09,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2050054.0,,,,0
+2022-10,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5986.0,,,,0
+2022-10,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,15468803.0,,,,0
+2022-10,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,18976744.0,,,,0
+2022-10,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,81.5,,,,1
+2022-10,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,155.0,,,,0
+2022-10,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,536507.0,,,,0
+2022-10,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1880426.0,,,,0
+2022-11,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5534.0,,,,0
+2022-11,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,13904623.0,,,,0
+2022-11,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,17000440.0,,,,0
+2022-11,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,81.8,,,,1
+2022-11,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,146.0,,,,0
+2022-11,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,489458.0,,,,0
+2022-11,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1726353.0,,,,0
+2022-12,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6102.0,,,,0
+2022-12,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,16134663.0,,,,0
+2022-12,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,19386965.0,,,,0
+2022-12,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,83.2,,,,1
+2022-12,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,163.0,,,,0
+2022-12,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,556153.0,,,,0
+2022-12,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2268757.0,,,,0
+2023-01,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6106.0,,,,0
+2023-01,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,16492796.0,,,,0
+2023-01,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,19699964.0,,,,0
+2023-01,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,83.7,,,,1
+2023-01,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,164.0,,,,0
+2023-01,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,566981.0,,,,0
+2023-01,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2137031.0,,,,0
+2023-02,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5766.0,,,,0
+2023-02,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,15216001.0,,,,0
+2023-02,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,17874276.0,,,,0
+2023-02,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,85.1,,,,1
+2023-02,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,149.0,,,,0
+2023-02,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,449526.0,,,,0
+2023-02,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1919213.0,,,,0
+2023-03,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6761.0,,,,0
+2023-03,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,17781663.0,,,,0
+2023-03,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,20508135.0,,,,0
+2023-03,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,86.7,,,,1
+2023-03,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,169.0,,,,0
+2023-03,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,579630.0,,,,0
+2023-03,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2357823.0,,,,0
+2023-04,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6369.0,,,,0
+2023-04,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,16617811.0,,,,0
+2023-04,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,19423924.0,,,,0
+2023-04,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,85.6,,,,1
+2023-04,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,158.0,,,,0
+2023-04,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,553786.0,,,,0
+2023-04,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2096622.0,,,,0
+2023-05,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6437.0,,,,0
+2023-05,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,17359453.0,,,,0
+2023-05,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,20295633.0,,,,0
+2023-05,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,85.5,,,,1
+2023-05,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,162.0,,,,0
+2023-05,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,565849.0,,,,0
+2023-05,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2230761.0,,,,0
+2023-06,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6911.0,,,,0
+2023-06,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,19431386.0,,,,0
+2023-06,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,22129975.0,,,,0
+2023-06,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,87.8,,,,1
+2023-06,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,172.0,,,,0
+2023-06,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,604515.0,,,,0
+2023-06,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2497749.0,,,,0
+2023-07,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7607.0,,,,0
+2023-07,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,21769535.0,,,,0
+2023-07,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,24272600.0,,,,0
+2023-07,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,89.7,,,,1
+2023-07,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,186.0,,,,0
+2023-07,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,675752.0,,,,0
+2023-07,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2852509.0,,,,0
+2023-08,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7722.0,,,,0
+2023-08,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,22016676.0,,,,0
+2023-08,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,24512010.0,,,,0
+2023-08,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,89.8,,,,1
+2023-08,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,186.0,,,,0
+2023-08,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,682394.0,,,,0
+2023-08,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2914625.0,,,,0
+2023-09,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6706.0,,,,0
+2023-09,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,19156477.0,,,,0
+2023-09,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,21980476.0,,,,0
+2023-09,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,87.2,,,,1
+2023-09,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,166.0,,,,0
+2023-09,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,615289.0,,,,0
+2023-09,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2554255.0,,,,0
+2023-10,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6524.0,,,,0
+2023-10,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,17460191.0,,,,0
+2023-10,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,20578566.0,,,,0
+2023-10,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,84.8,,,,1
+2023-10,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,162.0,,,,0
+2023-10,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,578431.0,,,,0
+2023-10,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2254505.0,,,,0
+2023-11,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,5972.0,,,,0
+2023-11,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,15384052.0,,,,0
+2023-11,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,18869854.0,,,,0
+2023-11,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,81.5,,,,1
+2023-11,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,156.0,,,,0
+2023-11,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,528779.0,,,,0
+2023-11,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,1993457.0,,,,0
+2023-12,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6757.0,,,,0
+2023-12,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,18064450.0,,,,0
+2023-12,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,21812390.0,,,,0
+2023-12,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.8,,,,1
+2023-12,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,177.0,,,,0
+2023-12,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,612347.0,,,,0
+2023-12,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2525674.0,,,,0
+2024-01,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6774.0,,,,0
+2024-01,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,18631717.0,,,,0
+2024-01,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,22409373.0,,,,0
+2024-01,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,83.1,,,,1
+2024-01,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,184.0,,,,0
+2024-01,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,622968.0,,,,0
+2024-01,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2319128.0,,,,0
+2024-02,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6696.0,,,,0
+2024-02,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,18015772.0,,,,0
+2024-02,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,21329680.0,,,,0
+2024-02,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,84.5,,,,1
+2024-02,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,174.0,,,,0
+2024-02,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,577863.0,,,,0
+2024-02,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2190428.0,,,,0
+2024-03,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7584.0,,,,0
+2024-03,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,20527545.0,,,,0
+2024-03,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,23831671.0,,,,0
+2024-03,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,86.1,,,,1
+2024-03,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,193.0,,,,0
+2024-03,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,607691.0,,,,0
+2024-03,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2679357.0,,,,0
+2024-04,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7001.0,,,,0
+2024-04,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,18644080.0,,,,0
+2024-04,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,22165109.0,,,,0
+2024-04,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,84.1,,,,1
+2024-04,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,177.0,,,,0
+2024-04,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,623712.0,,,,0
+2024-04,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2296654.0,,,,0
+2024-05,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7265.0,,,,0
+2024-05,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,19798151.0,,,,0
+2024-05,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,23428633.0,,,,0
+2024-05,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,84.5,,,,1
+2024-05,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,184.0,,,,0
+2024-05,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,660819.0,,,,0
+2024-05,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2446163.0,,,,0
+2024-06,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7491.0,,,,0
+2024-06,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,20947847.0,,,,0
+2024-06,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,24210428.0,,,,0
+2024-06,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,86.5,,,,1
+2024-06,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,187.0,,,,0
+2024-06,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,681376.0,,,,0
+2024-06,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2657318.0,,,,0
+2024-07,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,8316.0,,,,0
+2024-07,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,23551000.0,,,,0
+2024-07,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,26754892.0,,,,0
+2024-07,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,88.0,,,,1
+2024-07,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,204.0,,,,0
+2024-07,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,741231.0,,,,0
+2024-07,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2973441.0,,,,0
+2024-08,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,8457.0,,,,0
+2024-08,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,23841207.0,,,,0
+2024-08,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,26805442.0,,,,0
+2024-08,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,88.9,,,,1
+2024-08,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,204.0,,,,0
+2024-08,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,744790.0,,,,0
+2024-08,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2977253.0,,,,0
+2024-09,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7060.0,,,,0
+2024-09,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,19970857.0,,,,0
+2024-09,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,24090295.0,,,,0
+2024-09,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.9,,,,1
+2024-09,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,183.0,,,,0
+2024-09,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,676796.0,,,,0
+2024-09,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2467706.0,,,,0
+2024-10,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6991.0,,,,0
+2024-10,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,18738364.0,,,,0
+2024-10,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,22555238.0,,,,0
+2024-10,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,83.1,,,,1
+2024-10,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,175.0,,,,0
+2024-10,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,639833.0,,,,0
+2024-10,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2393221.0,,,,0
+2024-11,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6493.0,,,,0
+2024-11,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,16843820.0,,,,0
+2024-11,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,20458049.0,,,,0
+2024-11,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,82.3,,,,1
+2024-11,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,167.0,,,,0
+2024-11,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,586921.0,,,,0
+2024-11,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2167402.0,,,,0
+2024-12,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7319.0,,,,0
+2024-12,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,19560048.0,,,,0
+2024-12,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,23515136.0,,,,0
+2024-12,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,83.2,,,,1
+2024-12,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,192.0,,,,0
+2024-12,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,727980.0,,,,0
+2024-12,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2881379.0,,,,0
+2025-01,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6904.0,,,,0
+2025-01,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,19046918.0,,,,0
+2025-01,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,23501147.0,,,,0
+2025-01,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,81.0,,,,1
+2025-01,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,191.0,,,,0
+2025-01,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,673460.0,,,,0
+2025-01,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2396178.0,,,,0
+2025-02,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,6486.0,,,,0
+2025-02,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,17445830.0,,,,0
+2025-02,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,20778242.0,,,,0
+2025-02,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,84.0,,,,1
+2025-02,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,170.0,,,,0
+2025-02,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,585660.0,,,,0
+2025-02,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2134205.0,,,,0
+2025-03,Canada,2021A000011124,Passengers,Number,223,thousands,3,v11743,1.1,7453.0,,,,0
+2025-03,Canada,2021A000011124,Passenger-kilometres,Number,223,thousands,3,v11744,1.2,20264970.0,,,,0
+2025-03,Canada,2021A000011124,Available seat-kilometres,Number,223,thousands,3,v107645152,1.1,24253296.0,,,,0
+2025-03,Canada,2021A000011124,Load factor,Percent,239,units,0,v107645153,1.11,83.6,,,,1
+2025-03,Canada,2021A000011124,Hours flown,Number,223,thousands,3,v11747,1.5,197.0,,,,0
+2025-03,Canada,2021A000011124,Turbo fuel consumed,Litres,203,thousands,3,v11748,1.6,675851.0,,,,0
+2025-03,Canada,2021A000011124,Total operating revenues,Dollars,81,thousands,3,v11749,1.7,2597116.0,,,,0
